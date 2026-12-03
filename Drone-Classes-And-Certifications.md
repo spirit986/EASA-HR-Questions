@@ -1,3 +1,27 @@
+# PROPISI I UREDBI
+### Uredba 2018/1139
+Zaednička pravila u području civilnog zrakoplovstva, a što uključuje i bespilotne zrakoplove bez obzira na njihovu operativnu masu
+
+### EU 2019/945 - Delegirana uredba
+- Zahtevi za projektiranje i prozvodnju sustava bespilotnih zrakoplova
+- Pravila za stavljanje bespilotnih zrakoplova namenjenih za rad u otvorenoj kategoriji i dodatka za daljinsku identifikaciju na raspologanje na tržištu i za njihovo slobodno kretanje u EU
+- Pravila za operatore bespilotnih letala iz trećih zemlja
+
+### EU 2019/947 - Provedbena uredba
+Sadrži pravila i postupci za rad bespilotnih zrakoplova
+
+### EU 2016/679 - Okvira zakonodavstva za zaštitu podataka
+Svaka uporaba bespilotnog zrakoplova kojom se snimaju slika kojima se može identificirati pojedinac nalazi se u ovom okviru. Isto se primenuje i ako se bespilotnim zrakoplovom bilo koja vrsta podataka koja se može povezati s pojedincem (lokacija, pročela kuće, telefonski broj, registarski broj tablice vozila, infracrvena slika, itdl).
+
+### EZ 785/2004 - Uredba o zahtevima zračne prijevoznike i operatora zrakoplova u vezi s osiguranjem
+Takođe ovom uredbom utvrđuju minimalne razine pokrića osiguranja po nesreći, ovisno o maksimalnoj uzletnoj masi bespilotne lejelice.
+
+### EU 376/2014
+- Uredba o izvješćivanju, analizi i naknadnom postupanju u vezi s događajima u civilnom zrakoplovstvu.
+- **Cilj** - Poboljšati sigurnost civilnog zrakoplovstva osiguravanjem da se relevantne informacije o sigurnosti prijavljuju, prikupljaju, pohranjuju, štite, razmjenjuju, šire i analiziraju. Jedini cilj izvješćivanja je prevencija nesreća i incidenata — ne pripisivanje krivnje ili odgovornosti.
+- Uredba je relevantna za sve koji su uključeni u civilno zrakoplovstvo u EU/EEA i za države koje usklađuju propise s EASA standardima (uključujući Sjevernu Makedoniju u kontekstu zrakoplovnih propisa i certifikata).
+
+
 # Drone Classes and Certifications (EASA Open Category)
 
 Based on Regulation (EU) 2019/945 (drone classes) and Regulation (EU) 2019/947 (operations), as consolidated in the [EASA Easy Access Rules for UAS, revision June 2026](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-unmanned-aircraft-systems). Checked against the official text on 2026-11-29. Height limits are left out on purpose.
